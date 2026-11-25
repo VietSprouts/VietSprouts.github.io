@@ -4,3 +4,4 @@ The public website of Viet Sprouts: funny, educational cartoons that teach Vietn
 
 - Home: https://vietsprouts.github.io/
 - Privacy policy: https://vietsprouts.github.io/privacy.html
+- App privacy policy: https://vietsprouts.github.io/app-privacy.html
